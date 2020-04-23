@@ -1,4 +1,4 @@
-#Testing Sockets
+# Testing Sockets
 
 Open up node in your project folder (where socket.io-client has been npm installed)
 ```bash
@@ -9,7 +9,7 @@ Require the socket.io client and then open up a connection to the socket.io serv
 
 ```node
 > const io = require('socket.io-client')
-> const socket = io(`**${serverName}**`)
+> const socket = io(`${serverName}`)
 ```
 
 You can then create arbitrary listeners and emit arbitrary events from node. An arbitrary listener is in the form of **socket.on(`${eventName}`, callbackFn)** and an arbitrary event is in the form of **socket.emit(`${eventName}`)**
